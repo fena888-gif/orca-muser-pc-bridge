@@ -1,0 +1,22 @@
+# Secrets and local config
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+.muser/
+gui.json
+server.json
+
+# Local work files
+q.txt
+a.md
+__pycache__/
+*.pyc
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

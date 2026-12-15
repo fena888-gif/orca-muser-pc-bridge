@@ -1,0 +1,5 @@
+name: "orca_muser_pc_bridge"
+title: "Orca 與 muser PC 直連"
+description: "Use an Orca Bot webhook plus a muser terminal window to reach the user's Windows PC from Muse, dispatch local agents by the user's rules, and recover from offline or 401 failures."
+category: "Work and knowledge"
+include_in_prompt: true
